@@ -23,3 +23,7 @@ git rebase -i HEAD~3 まとめるcommitをsquashとする
 　　pick 491zf18 Update ###
 　　squash 391ca25 Update ###
 　　squash 996d0aa Update ### 
+　
+git stash -u 新規作成ファイルも含めて退避
+git stash list 退避した内容をリスト出力
+git stash apply stash@{番号} 退避した内容を復活 
