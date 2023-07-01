@@ -18,7 +18,7 @@ git reset HEAD@{該当番号 or commit番号} 誤った削除を引数指定す�
 git remote -v  originブランチURLを確認
 git push -f origin <ブランチ名>  強制的にリモートブランチにpushする
 　
-git rebase --abort  A
+git rebase --abort  直前のrebaseコマンドを取り消す
 git rebase -i HEAD~3 まとめるcommitをsquashとする
 　　pick 491zf18 Update ###
 　　squash 391ca25 Update ###
