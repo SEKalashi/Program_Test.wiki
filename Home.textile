@@ -17,13 +17,14 @@ git reset HEAD@{該当番号 or commit番号} 誤った削除を引数指定す�
 　
 git remote -v  originブランチURLを確認
 git push -f origin <ブランチ名>  強制的にリモートブランチにpushする
+※(git reset --hard HEAD~ した後)
 　
 git rebase --abort  直前のrebaseコマンドを取り消す
 git rebase -i HEAD~3 まとめるcommitをsquashとする
 　　pick 491zf18 Update ###
 　　squash 391ca25 Update ###
-　　squash 996d0aa Update ### 
+　　squash 996d0aa Update ###
 　
 git stash -u 新規作成ファイルも含めて退避
 git stash list 退避した内容をリスト出力
-git stash apply stash@{番号} 退避した内容を復活 
+git stash apply stash@{番号} 退避した内容を復活
