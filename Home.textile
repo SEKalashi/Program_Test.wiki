@@ -30,5 +30,4 @@ git stash list 退避した内容をリスト出力
 git stash apply stash@{番号} 退避した内容を復活
 
 ■参照URL
-・lambda修正について
-https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena/client/start_query_execution.html#start-query-execution
+"lambda修正について":https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena/client/start_query_execution.html#start-query-execution
