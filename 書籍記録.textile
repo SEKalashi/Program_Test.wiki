@@ -7,9 +7,9 @@
 記憶の定着には、チャンク化が効果的
 
 public class BinaryCalculator {
-  pulic static void mian(Integer n) {
-    System.out.pintln(Integer.toBinaryString(n));
-  }
+　　pulic static void mian(Integer n) {
+　　　　System.out.pintln(Integer.toBinaryString(n));
+　　}
 }
 
 フラッシュカードによる記憶定着方法
