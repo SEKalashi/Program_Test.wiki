@@ -6,15 +6,11 @@
 ワーキングメモリと短期記憶は、人に寄って大きな差がつけられないため、長期記憶の保存が大切。
 記憶の定着には、チャンク化が効果的
 
-`public class BinaryCalculator {`
-
-  `pulic static void mian(Integer n) {`
-
-    `System.out.pintln(Integer.toBinaryString(n));`
-
-  `}`
-
-`}`
+public class BinaryCalculator {
+  pulic static void mian(Integer n) {
+    System.out.pintln(Integer.toBinaryString(n));
+  }
+}
 
 フラッシュカードによる記憶定着方法
 
