@@ -7,8 +7,8 @@
 記憶の定着には、チャンク化が効果的
 
 public class BinaryCalculator {
-　　pulic static void mian(Integer n) {
-　　　　System.out.pintln(Integer.toBinaryString(n));
+　　public static void mian(Integer n) {
+　　　　System.out.println(Integer.toBinaryString(n));
 　　}
 }
 
