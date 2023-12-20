@@ -29,5 +29,14 @@ git stash -u 新規作成ファイルも含めて退避
 git stash list 退避した内容をリスト出力
 git stash apply stash@{番号} 退避した内容を復活
 
-■参照URL
-"lambda修正について":https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena/client/start_query_execution.html#start-query-execution
+■Python
+pip install moto==3.0.0
+python -V
+pytest -v test_app.py
+--capture=no print文を出力したい時のオプション
+　
+python -m pip list --outdated
+pip install --upgrade boto3
+export AWS_DEFAULT_REGION=ap-northeast-1
+pipdeptree
+pip check
