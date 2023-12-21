@@ -33,7 +33,7 @@ git stash apply stash@{番号} 退避した内容を復活
 pip install moto==3.0.0
 python -V
 pytest -v test_app.py
---capture=no print文を出力したい時のオプション
+- -capture=no print文を出力したい時のオプション
 　
 python -m pip list --outdated
 pip install --upgrade boto3
